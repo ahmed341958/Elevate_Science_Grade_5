@@ -1,0 +1,1960 @@
+{
+ "title": "Savvas Elevate Science Grade 5",
+ "questions": [
+  {
+   "id": "g5_q1",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What usually starts a scientific investigation?",
+   "choices": [
+    "A question",
+    "A conclusion",
+    "A final graph",
+    "A report"
+   ],
+   "answer": 0,
+   "tip": "Scientists wonder first.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q2",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is a testable prediction called?",
+   "choices": [
+    "Hypothesis",
+    "Data",
+    "Conclusion",
+    "Variable"
+   ],
+   "answer": 0,
+   "tip": "You make it before testing.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q3",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What is the factor you change on purpose?",
+   "choices": [
+    "Independent variable",
+    "Dependent variable",
+    "Constant",
+    "Result"
+   ],
+   "answer": 0,
+   "tip": "You control this choice.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q4",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Why do scientists repeat trials?",
+   "choices": [
+    "To make results more reliable",
+    "To change the question",
+    "To skip data",
+    "To guarantee they were right"
+   ],
+   "answer": 0,
+   "tip": "One trial may be a fluke.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q5",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "You test how water temperature affects dissolving time. What is the dependent variable?",
+   "choices": [
+    "Dissolving time",
+    "Water temperature",
+    "Cup size",
+    "Amount of sugar"
+   ],
+   "answer": 0,
+   "tip": "It is what you measure.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q6",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L1: Observe Matter",
+   "difficulty": "easy",
+   "q": "What is anything that has mass and takes up space?",
+   "choices": [
+    "Matter",
+    "Energy",
+    "Sound",
+    "Time"
+   ],
+   "answer": 0,
+   "tip": "A rock and air both count.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q7",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L1: Observe Matter",
+   "difficulty": "easy",
+   "q": "Which tool measures mass?",
+   "choices": [
+    "Balance",
+    "Thermometer",
+    "Ruler",
+    "Stopwatch"
+   ],
+   "answer": 0,
+   "tip": "It compares masses.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q8",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L1: Observe Matter",
+   "difficulty": "medium",
+   "q": "What is volume?",
+   "choices": [
+    "The space matter takes up",
+    "The pull of gravity",
+    "How hot something is",
+    "How fast it moves"
+   ],
+   "answer": 0,
+   "tip": "Think of a measuring cup.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q9",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L1: Observe Matter",
+   "difficulty": "medium",
+   "q": "Which observation is a measurement?",
+   "choices": [
+    "The rod is 12 cm long",
+    "The rod is shiny",
+    "The rod is nice",
+    "The rod is gray"
+   ],
+   "answer": 0,
+   "tip": "It has a number and unit.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q10",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L1: Observe Matter",
+   "difficulty": "hard",
+   "q": "Water rises from 40 mL to 55 mL when a stone is added. What is the stone's volume?",
+   "choices": [
+    "15 mL",
+    "55 mL",
+    "95 mL",
+    "40 mL"
+   ],
+   "answer": 0,
+   "tip": "Subtract.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q11",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L2: Model Matter",
+   "difficulty": "easy",
+   "q": "What tiny pieces make up matter?",
+   "choices": [
+    "Particles",
+    "Shadows",
+    "Waves of light",
+    "Crystals only"
+   ],
+   "answer": 0,
+   "tip": "Too small to see.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q12",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L2: Model Matter",
+   "difficulty": "easy",
+   "q": "Why do scientists use models?",
+   "choices": [
+    "To show things hard to see",
+    "To replace all tests",
+    "To add mass",
+    "To stop change"
+   ],
+   "answer": 0,
+   "tip": "Think of very small or large things.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q13",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L2: Model Matter",
+   "difficulty": "medium",
+   "q": "Which state has particles packed closely in fixed places?",
+   "choices": [
+    "Solid",
+    "Liquid",
+    "Gas",
+    "None of these"
+   ],
+   "answer": 0,
+   "tip": "They only vibrate.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q14",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L2: Model Matter",
+   "difficulty": "medium",
+   "q": "A syringe of air can be squeezed. What does this show?",
+   "choices": [
+    "Gas particles have space between them",
+    "Air has no particles",
+    "Particles shrink to nothing",
+    "Air is a solid"
+   ],
+   "answer": 0,
+   "tip": "Think about gaps.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q15",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L2: Model Matter",
+   "difficulty": "hard",
+   "q": "Sugar seems to vanish in water. What does a particle model show?",
+   "choices": [
+    "Sugar particles spread among water particles",
+    "Sugar is destroyed",
+    "Sugar turns into air",
+    "Water loses its particles"
+   ],
+   "answer": 0,
+   "tip": "It still tastes sweet.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q16",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L3: Properties of Matter",
+   "difficulty": "easy",
+   "q": "Which material is attracted to a magnet?",
+   "choices": [
+    "Iron",
+    "Wood",
+    "Plastic",
+    "Glass"
+   ],
+   "answer": 0,
+   "tip": "A metal.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q17",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L3: Properties of Matter",
+   "difficulty": "easy",
+   "q": "What is it called when a substance can dissolve?",
+   "choices": [
+    "Solubility",
+    "Hardness",
+    "Magnetism",
+    "Mass"
+   ],
+   "answer": 0,
+   "tip": "Think of salt in water.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q18",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L3: Properties of Matter",
+   "difficulty": "medium",
+   "q": "Which property tells how well heat moves through a material?",
+   "choices": [
+    "Thermal conductivity",
+    "Color",
+    "Volume",
+    "Shape"
+   ],
+   "answer": 0,
+   "tip": "Metal pans heat fast.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q19",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L3: Properties of Matter",
+   "difficulty": "medium",
+   "q": "Which mineral or material would scratch the others?",
+   "choices": [
+    "The hardest one",
+    "The shiniest one",
+    "The largest one",
+    "The lightest one"
+   ],
+   "answer": 0,
+   "tip": "Scratching tests hardness.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q20",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Properties of Matter",
+   "lesson": "L3: Properties of Matter",
+   "difficulty": "hard",
+   "q": "Which property stays the same when you cut a copper block in half?",
+   "choices": [
+    "Density",
+    "Mass",
+    "Volume",
+    "Length"
+   ],
+   "answer": 0,
+   "tip": "It does not depend on amount.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q21",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L1: States of Matter?",
+   "difficulty": "easy",
+   "q": "Which state keeps its own shape?",
+   "choices": [
+    "Solid",
+    "Liquid",
+    "Gas",
+    "Steam"
+   ],
+   "answer": 0,
+   "tip": "Think of a brick.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q22",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L1: States of Matter?",
+   "difficulty": "easy",
+   "q": "Which state spreads to fill its whole container?",
+   "choices": [
+    "Gas",
+    "Solid",
+    "Liquid",
+    "Ice"
+   ],
+   "answer": 0,
+   "tip": "Like air in a room.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q23",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L1: States of Matter?",
+   "difficulty": "medium",
+   "q": "What is the change from liquid to gas called?",
+   "choices": [
+    "Evaporation",
+    "Condensation",
+    "Freezing",
+    "Melting"
+   ],
+   "answer": 0,
+   "tip": "Puddles dry up.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q24",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L1: States of Matter?",
+   "difficulty": "medium",
+   "q": "What happens to particles when heated?",
+   "choices": [
+    "They move faster",
+    "They stop",
+    "They disappear",
+    "They gain no energy"
+   ],
+   "answer": 0,
+   "tip": "Heat adds energy.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q25",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L1: States of Matter?",
+   "difficulty": "hard",
+   "q": "Which change releases heat to the surroundings?",
+   "choices": [
+    "Freezing",
+    "Melting",
+    "Evaporating",
+    "Boiling"
+   ],
+   "answer": 0,
+   "tip": "The substance cools.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q26",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L2: Physical Changes",
+   "difficulty": "easy",
+   "q": "Which is a physical change?",
+   "choices": [
+    "Cutting paper",
+    "Burning paper",
+    "Rusting iron",
+    "Baking a cake"
+   ],
+   "answer": 0,
+   "tip": "No new substance forms.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q27",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L2: Physical Changes",
+   "difficulty": "easy",
+   "q": "Melting ice is what kind of change?",
+   "choices": [
+    "Physical",
+    "Chemical",
+    "Nuclear",
+    "Not a change"
+   ],
+   "answer": 0,
+   "tip": "It is still water.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q28",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L2: Physical Changes",
+   "difficulty": "medium",
+   "q": "What stays the same in a physical change?",
+   "choices": [
+    "The kind of substance",
+    "The shape always",
+    "The state always",
+    "The size always"
+   ],
+   "answer": 0,
+   "tip": "Identity is kept.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q29",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L2: Physical Changes",
+   "difficulty": "medium",
+   "q": "Which shows a change of state?",
+   "choices": [
+    "Wax melting",
+    "Wood being sanded",
+    "Foil being folded",
+    "Glass breaking"
+   ],
+   "answer": 0,
+   "tip": "Solid to liquid.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q30",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L2: Physical Changes",
+   "difficulty": "hard",
+   "q": "10 g of ice melts in a closed bag. What is the mass of the water?",
+   "choices": [
+    "10 g",
+    "8 g",
+    "12 g",
+    "0 g"
+   ],
+   "answer": 0,
+   "tip": "Mass is conserved.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q31",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L3: Chemical Changes",
+   "difficulty": "easy",
+   "q": "Which is a chemical change?",
+   "choices": [
+    "Iron rusting",
+    "Ice melting",
+    "Paper tearing",
+    "Water boiling"
+   ],
+   "answer": 0,
+   "tip": "A new substance forms.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q32",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L3: Chemical Changes",
+   "difficulty": "easy",
+   "q": "What forms in a chemical change?",
+   "choices": [
+    "New substances",
+    "Only smaller pieces",
+    "Only a new shape",
+    "Nothing"
+   ],
+   "answer": 0,
+   "tip": "Properties change.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q33",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L3: Chemical Changes",
+   "difficulty": "medium",
+   "q": "Which is a sign of a chemical change?",
+   "choices": [
+    "Gas bubbles from mixing",
+    "A new shape",
+    "A smaller size",
+    "Sorting by color"
+   ],
+   "answer": 0,
+   "tip": "Not from boiling.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q34",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L3: Chemical Changes",
+   "difficulty": "medium",
+   "q": "Which change is hard to reverse?",
+   "choices": [
+    "Burning wood",
+    "Freezing water",
+    "Folding cloth",
+    "Melting butter"
+   ],
+   "answer": 0,
+   "tip": "Ash does not become wood.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q35",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L3: Chemical Changes",
+   "difficulty": "hard",
+   "q": "Gas escapes an open cup and the mass reading drops. Why?",
+   "choices": [
+    "Some matter left the cup",
+    "Matter was destroyed",
+    "Gas has negative mass",
+    "The cup shrank"
+   ],
+   "answer": 0,
+   "tip": "Total mass is still conserved.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q36",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L4: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "Which is a mixture?",
+   "choices": [
+    "Fruit salad",
+    "Pure gold",
+    "Pure water",
+    "Oxygen gas"
+   ],
+   "answer": 0,
+   "tip": "Parts are combined, not bonded.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q37",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L4: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "In salt water, what is the solvent?",
+   "choices": [
+    "Water",
+    "Salt",
+    "Both equally",
+    "The cup"
+   ],
+   "answer": 0,
+   "tip": "It does the dissolving.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q38",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L4: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "How can you separate sand from water?",
+   "choices": [
+    "Filtering",
+    "Freezing the cup",
+    "Using a magnet",
+    "Stirring"
+   ],
+   "answer": 0,
+   "tip": "A filter traps solids.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q39",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L4: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "How can you get salt back from salt water?",
+   "choices": [
+    "Evaporate the water",
+    "Use a sieve",
+    "Use a magnet",
+    "Shake it"
+   ],
+   "answer": 0,
+   "tip": "The salt is left behind.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q40",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Changes in Matter",
+   "lesson": "L4: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "How would you separate iron filings, sand and salt first?",
+   "choices": [
+    "Use a magnet",
+    "Add a flame",
+    "Freeze it",
+    "Weigh it"
+   ],
+   "answer": 0,
+   "tip": "Only one part is magnetic.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g5_q41",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L1: Geosphere and Biosphere",
+   "difficulty": "easy",
+   "q": "Which sphere includes rocks and soil?",
+   "choices": [
+    "Geosphere",
+    "Atmosphere",
+    "Hydrosphere",
+    "Biosphere"
+   ],
+   "answer": 0,
+   "tip": "Geo means Earth.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q42",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L1: Geosphere and Biosphere",
+   "difficulty": "easy",
+   "q": "Which sphere includes all living things?",
+   "choices": [
+    "Biosphere",
+    "Geosphere",
+    "Atmosphere",
+    "Hydrosphere"
+   ],
+   "answer": 0,
+   "tip": "Bio means life.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q43",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L1: Geosphere and Biosphere",
+   "difficulty": "medium",
+   "q": "Roots cracking a rock shows which spheres interacting?",
+   "choices": [
+    "Biosphere and geosphere",
+    "Atmosphere and hydrosphere",
+    "Only geosphere",
+    "Only biosphere"
+   ],
+   "answer": 0,
+   "tip": "A plant and a rock.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q44",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L1: Geosphere and Biosphere",
+   "difficulty": "medium",
+   "q": "What is Earth's outer solid layer of land and seafloor?",
+   "choices": [
+    "Crust",
+    "Core",
+    "Mantle",
+    "Magma"
+   ],
+   "answer": 0,
+   "tip": "The thinnest layer.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q45",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L1: Geosphere and Biosphere",
+   "difficulty": "hard",
+   "q": "How do earthworms link the biosphere and geosphere?",
+   "choices": [
+    "They mix and enrich soil",
+    "They make rain",
+    "They form the core",
+    "They cause tides"
+   ],
+   "answer": 0,
+   "tip": "Think of their tunnels.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q46",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L2: Hydrosphere and Atmosphere",
+   "difficulty": "easy",
+   "q": "Which sphere includes Earth's water?",
+   "choices": [
+    "Hydrosphere",
+    "Geosphere",
+    "Atmosphere",
+    "Biosphere"
+   ],
+   "answer": 0,
+   "tip": "Hydro means water.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q47",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L2: Hydrosphere and Atmosphere",
+   "difficulty": "easy",
+   "q": "Which sphere is the layer of gases?",
+   "choices": [
+    "Atmosphere",
+    "Hydrosphere",
+    "Geosphere",
+    "Biosphere"
+   ],
+   "answer": 0,
+   "tip": "You breathe it.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q48",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L2: Hydrosphere and Atmosphere",
+   "difficulty": "medium",
+   "q": "What is the most common gas in the air?",
+   "choices": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "About 78 percent.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q49",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L2: Hydrosphere and Atmosphere",
+   "difficulty": "medium",
+   "q": "How does the ocean affect coastal weather?",
+   "choices": [
+    "It makes temperatures milder",
+    "It stops all rain",
+    "It removes the air",
+    "It has no effect"
+   ],
+   "answer": 0,
+   "tip": "Water heats and cools slowly.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q50",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Earth's Systems",
+   "lesson": "L2: Hydrosphere and Atmosphere",
+   "difficulty": "hard",
+   "q": "Why is one side of a mountain often drier?",
+   "choices": [
+    "Air drops its rain on the other side",
+    "Rocks drink the air",
+    "The Sun never shines there",
+    "There is no atmosphere"
+   ],
+   "answer": 0,
+   "tip": "This is a rain shadow.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g5_q51",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L1: Water Cycle",
+   "difficulty": "easy",
+   "q": "What powers the water cycle?",
+   "choices": [
+    "The Sun",
+    "The Moon",
+    "Volcanoes",
+    "Magnets"
+   ],
+   "answer": 0,
+   "tip": "It warms water.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q52",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L1: Water Cycle",
+   "difficulty": "easy",
+   "q": "What is water vapor cooling into droplets?",
+   "choices": [
+    "Condensation",
+    "Evaporation",
+    "Runoff",
+    "Melting"
+   ],
+   "answer": 0,
+   "tip": "Clouds form this way.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q53",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L1: Water Cycle",
+   "difficulty": "medium",
+   "q": "What is water falling from clouds?",
+   "choices": [
+    "Precipitation",
+    "Transpiration",
+    "Infiltration",
+    "Evaporation"
+   ],
+   "answer": 0,
+   "tip": "Rain or snow.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q54",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L1: Water Cycle",
+   "difficulty": "medium",
+   "q": "What is water vapor released by plants?",
+   "choices": [
+    "Transpiration",
+    "Precipitation",
+    "Runoff",
+    "Freezing"
+   ],
+   "answer": 0,
+   "tip": "It leaves through leaves.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q55",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L1: Water Cycle",
+   "difficulty": "hard",
+   "q": "What happens to runoff when soil is paved over?",
+   "choices": [
+    "It increases",
+    "It stops",
+    "It all soaks in",
+    "It turns to ice"
+   ],
+   "answer": 0,
+   "tip": "Pavement blocks soaking.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q56",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L2: Earth's Freshwater",
+   "difficulty": "easy",
+   "q": "Which is freshwater?",
+   "choices": [
+    "A river",
+    "An ocean",
+    "A salty sea",
+    "Seawater in a tide pool"
+   ],
+   "answer": 0,
+   "tip": "It has little salt.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q57",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L2: Earth's Freshwater",
+   "difficulty": "easy",
+   "q": "Where is most of Earth's freshwater?",
+   "choices": [
+    "Glaciers and ice caps",
+    "Rivers",
+    "Lakes",
+    "Clouds"
+   ],
+   "answer": 0,
+   "tip": "It is frozen.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q58",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L2: Earth's Freshwater",
+   "difficulty": "medium",
+   "q": "What is water stored underground called?",
+   "choices": [
+    "Groundwater",
+    "Runoff",
+    "Vapor",
+    "Seawater"
+   ],
+   "answer": 0,
+   "tip": "Wells reach it.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q59",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L2: Earth's Freshwater",
+   "difficulty": "medium",
+   "q": "Which saves freshwater?",
+   "choices": [
+    "Fixing leaks",
+    "Leaving taps on",
+    "Watering at noon",
+    "Washing tiny loads"
+   ],
+   "answer": 0,
+   "tip": "Stop waste.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q60",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L2: Earth's Freshwater",
+   "difficulty": "hard",
+   "q": "Why must people protect freshwater?",
+   "choices": [
+    "Only a small share of water is fresh",
+    "The ocean is shrinking away",
+    "Rain is salty",
+    "Rivers never refill"
+   ],
+   "answer": 0,
+   "tip": "About 3 percent.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q61",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L3: Earth's Ocean",
+   "difficulty": "easy",
+   "q": "About how much of Earth's surface does ocean cover?",
+   "choices": [
+    "About 70 percent",
+    "About 10 percent",
+    "About 30 percent",
+    "All of it"
+   ],
+   "answer": 0,
+   "tip": "More than half.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q62",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L3: Earth's Ocean",
+   "difficulty": "easy",
+   "q": "What makes seawater salty?",
+   "choices": [
+    "Dissolved salts",
+    "Sand",
+    "Fish",
+    "Sunlight"
+   ],
+   "answer": 0,
+   "tip": "Minerals dissolve.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q63",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L3: Earth's Ocean",
+   "difficulty": "medium",
+   "q": "What mainly causes ocean tides?",
+   "choices": [
+    "The Moon's gravity",
+    "Wind only",
+    "Fish",
+    "Clouds"
+   ],
+   "answer": 0,
+   "tip": "Something in the sky pulls.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q64",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L3: Earth's Ocean",
+   "difficulty": "medium",
+   "q": "What causes most surface waves?",
+   "choices": [
+    "Wind",
+    "The seafloor's color",
+    "Rain clouds only",
+    "Salt"
+   ],
+   "answer": 0,
+   "tip": "Air moves water.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q65",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Water",
+   "lesson": "L3: Earth's Ocean",
+   "difficulty": "hard",
+   "q": "Why is the deep ocean dark and cold?",
+   "choices": [
+    "Sunlight cannot reach it",
+    "It has more salt than water",
+    "It is above the clouds",
+    "The Moon blocks it"
+   ],
+   "answer": 0,
+   "tip": "Think of light fading.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g5_q66",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L1: Brightness of the Sun and Other Stars",
+   "difficulty": "easy",
+   "q": "What is the Sun?",
+   "choices": [
+    "A star",
+    "A planet",
+    "A moon",
+    "A comet"
+   ],
+   "answer": 0,
+   "tip": "It makes its own light.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q67",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L1: Brightness of the Sun and Other Stars",
+   "difficulty": "easy",
+   "q": "Why does the Sun look brighter than other stars?",
+   "choices": [
+    "It is much closer",
+    "It is the largest star",
+    "Other stars make no light",
+    "It is made of fire wood"
+   ],
+   "answer": 0,
+   "tip": "Think of distance.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q68",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L1: Brightness of the Sun and Other Stars",
+   "difficulty": "medium",
+   "q": "Two equal lamps are at different distances. Which looks brighter?",
+   "choices": [
+    "The nearer one",
+    "The farther one",
+    "Both the same",
+    "Neither"
+   ],
+   "answer": 0,
+   "tip": "Stars work this way too.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q69",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L1: Brightness of the Sun and Other Stars",
+   "difficulty": "medium",
+   "q": "What is apparent brightness?",
+   "choices": [
+    "How bright a star looks from Earth",
+    "A star's mass",
+    "A star's age",
+    "A star's color"
+   ],
+   "answer": 0,
+   "tip": "Apparent means how it looks.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q70",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L1: Brightness of the Sun and Other Stars",
+   "difficulty": "hard",
+   "q": "Star A and B look equally bright, but A is farther. Which gives off more light?",
+   "choices": [
+    "Star A",
+    "Star B",
+    "Both the same",
+    "Neither"
+   ],
+   "answer": 0,
+   "tip": "It shines from farther away.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q71",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L2: Inner Solar System",
+   "difficulty": "easy",
+   "q": "Which planet is closest to the Sun?",
+   "choices": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "answer": 0,
+   "tip": "It is small.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q72",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L2: Inner Solar System",
+   "difficulty": "easy",
+   "q": "Which is called the red planet?",
+   "choices": [
+    "Mars",
+    "Venus",
+    "Mercury",
+    "Jupiter"
+   ],
+   "answer": 0,
+   "tip": "Rusty soil.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q73",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L2: Inner Solar System",
+   "difficulty": "medium",
+   "q": "What are the inner planets mostly made of?",
+   "choices": [
+    "Rock and metal",
+    "Gas",
+    "Ice only",
+    "Water"
+   ],
+   "answer": 0,
+   "tip": "They have solid surfaces.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q74",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L2: Inner Solar System",
+   "difficulty": "medium",
+   "q": "Which is the hottest planet?",
+   "choices": [
+    "Venus",
+    "Mercury",
+    "Earth",
+    "Mars"
+   ],
+   "answer": 0,
+   "tip": "Thick clouds trap heat.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q75",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L2: Inner Solar System",
+   "difficulty": "hard",
+   "q": "Where is the main asteroid belt?",
+   "choices": [
+    "Between Mars and Jupiter",
+    "Between Earth and Venus",
+    "Inside Mercury's orbit",
+    "Beyond Neptune"
+   ],
+   "answer": 0,
+   "tip": "It divides inner and outer.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q76",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L3: Outer Solar System",
+   "difficulty": "easy",
+   "q": "Which is the largest planet?",
+   "choices": [
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune"
+   ],
+   "answer": 0,
+   "tip": "It has a Great Red Spot.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q77",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L3: Outer Solar System",
+   "difficulty": "easy",
+   "q": "Which planet is famous for bright rings?",
+   "choices": [
+    "Saturn",
+    "Mars",
+    "Venus",
+    "Earth"
+   ],
+   "answer": 0,
+   "tip": "Made of ice and rock.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q78",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L3: Outer Solar System",
+   "difficulty": "medium",
+   "q": "Which are the ice giants?",
+   "choices": [
+    "Uranus and Neptune",
+    "Jupiter and Saturn",
+    "Mars and Venus",
+    "Mercury and Mars"
+   ],
+   "answer": 0,
+   "tip": "The two farthest planets.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q79",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L3: Outer Solar System",
+   "difficulty": "medium",
+   "q": "Which is a dwarf planet?",
+   "choices": [
+    "Pluto",
+    "Neptune",
+    "Uranus",
+    "Saturn"
+   ],
+   "answer": 0,
+   "tip": "Reclassified in 2006.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q80",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): Solar System",
+   "lesson": "L3: Outer Solar System",
+   "difficulty": "hard",
+   "q": "Why does Neptune take longer than Jupiter to orbit?",
+   "choices": [
+    "It is farther from the Sun",
+    "It is bigger",
+    "It spins backward",
+    "It has no gravity"
+   ],
+   "answer": 0,
+   "tip": "Longer path, slower speed.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q81",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L1: Earth's Gravitational Force",
+   "difficulty": "easy",
+   "q": "What force pulls objects toward Earth?",
+   "choices": [
+    "Gravity",
+    "Magnetism",
+    "Friction",
+    "Electricity"
+   ],
+   "answer": 0,
+   "tip": "Dropped things fall.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q82",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L1: Earth's Gravitational Force",
+   "difficulty": "easy",
+   "q": "Which way does Earth's gravity pull?",
+   "choices": [
+    "Toward Earth's center",
+    "Toward the sky",
+    "Toward the east",
+    "Toward the Moon only"
+   ],
+   "answer": 0,
+   "tip": "Down, everywhere.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q83",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L1: Earth's Gravitational Force",
+   "difficulty": "medium",
+   "q": "What keeps the Moon in orbit around Earth?",
+   "choices": [
+    "Gravity",
+    "Wind",
+    "Sunlight",
+    "Air pressure"
+   ],
+   "answer": 0,
+   "tip": "A pull.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q84",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L1: Earth's Gravitational Force",
+   "difficulty": "medium",
+   "q": "How does your weight on the Moon compare to Earth?",
+   "choices": [
+    "It is less",
+    "It is more",
+    "It is the same",
+    "It doubles"
+   ],
+   "answer": 0,
+   "tip": "The Moon has less mass.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q85",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L1: Earth's Gravitational Force",
+   "difficulty": "hard",
+   "q": "A ball is thrown up. When does gravity act on it?",
+   "choices": [
+    "The whole time",
+    "Only while falling",
+    "Only at the top",
+    "Only at landing"
+   ],
+   "answer": 0,
+   "tip": "It never switches off.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q86",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L2: Earth's Movements in Space",
+   "difficulty": "easy",
+   "q": "What causes day and night?",
+   "choices": [
+    "Earth's rotation",
+    "Earth's orbit",
+    "The Moon's light",
+    "Clouds"
+   ],
+   "answer": 0,
+   "tip": "Earth spins.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q87",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L2: Earth's Movements in Space",
+   "difficulty": "easy",
+   "q": "How long is one orbit of Earth around the Sun?",
+   "choices": [
+    "About 1 year",
+    "About 1 day",
+    "About 1 month",
+    "About 1 week"
+   ],
+   "answer": 0,
+   "tip": "A revolution.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q88",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L2: Earth's Movements in Space",
+   "difficulty": "medium",
+   "q": "What mainly causes seasons?",
+   "choices": [
+    "Earth's tilted axis",
+    "Distance to the Moon",
+    "Daily spinning",
+    "Cloud cover"
+   ],
+   "answer": 0,
+   "tip": "Sunlight angle changes.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q89",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L2: Earth's Movements in Space",
+   "difficulty": "medium",
+   "q": "How long is one rotation of Earth?",
+   "choices": [
+    "About 24 hours",
+    "About 365 days",
+    "About 28 days",
+    "About 12 hours"
+   ],
+   "answer": 0,
+   "tip": "One day.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q90",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L2: Earth's Movements in Space",
+   "difficulty": "hard",
+   "q": "It is summer in the north. What is it in the south?",
+   "choices": [
+    "Winter",
+    "Summer",
+    "Spring",
+    "Autumn"
+   ],
+   "answer": 0,
+   "tip": "The tilt is opposite.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q91",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L3: Patterns over Time?",
+   "difficulty": "easy",
+   "q": "Where does the Sun appear to rise?",
+   "choices": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "answer": 0,
+   "tip": "Opposite of where it sets.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q92",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L3: Patterns over Time?",
+   "difficulty": "easy",
+   "q": "When are shadows usually shortest?",
+   "choices": [
+    "Around midday",
+    "At sunrise",
+    "At sunset",
+    "Late evening"
+   ],
+   "answer": 0,
+   "tip": "The Sun is highest.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q93",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L3: Patterns over Time?",
+   "difficulty": "medium",
+   "q": "About how long is the cycle of Moon phases?",
+   "choices": [
+    "29.5 days",
+    "7 days",
+    "24 hours",
+    "365 days"
+   ],
+   "answer": 0,
+   "tip": "About a month.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q94",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L3: Patterns over Time?",
+   "difficulty": "medium",
+   "q": "Why do we see different constellations during the year?",
+   "choices": [
+    "Earth orbits the Sun",
+    "Stars switch off",
+    "The Moon moves them",
+    "Clouds reshape them"
+   ],
+   "answer": 0,
+   "tip": "Our night view changes.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q95",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Patterns in Space",
+   "lesson": "L3: Patterns over Time?",
+   "difficulty": "hard",
+   "q": "Why does the Moon seem to change shape?",
+   "choices": [
+    "We see different amounts of its lit half",
+    "Earth's shadow covers it nightly",
+    "It shrinks",
+    "Clouds cut it"
+   ],
+   "answer": 0,
+   "tip": "The Sun lights half of it.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g5_q96",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L1: Energy and Food",
+   "difficulty": "easy",
+   "q": "Where does the energy in most food first come from?",
+   "choices": [
+    "The Sun",
+    "Soil",
+    "Rocks",
+    "The Moon"
+   ],
+   "answer": 0,
+   "tip": "Trace it back to plants.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q97",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L1: Energy and Food",
+   "difficulty": "easy",
+   "q": "Why do living things need food?",
+   "choices": [
+    "For energy and growth",
+    "To make gravity",
+    "To stop breathing",
+    "To make sunlight"
+   ],
+   "answer": 0,
+   "tip": "Think of your body.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q98",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L1: Energy and Food",
+   "difficulty": "medium",
+   "q": "What do we call a living thing that makes its own food?",
+   "choices": [
+    "Producer",
+    "Consumer",
+    "Decomposer",
+    "Predator"
+   ],
+   "answer": 0,
+   "tip": "Plants do this.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q99",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L1: Energy and Food",
+   "difficulty": "medium",
+   "q": "What do we call a living thing that eats others?",
+   "choices": [
+    "Consumer",
+    "Producer",
+    "Mineral",
+    "Sunlight"
+   ],
+   "answer": 0,
+   "tip": "It cannot make food.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q100",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L1: Energy and Food",
+   "difficulty": "hard",
+   "q": "Which shows the correct energy path?",
+   "choices": [
+    "Sun, grass, rabbit, fox",
+    "Fox, rabbit, grass, Sun",
+    "Grass, Sun, fox, rabbit",
+    "Rabbit, Sun, grass, fox"
+   ],
+   "answer": 0,
+   "tip": "Start with the Sun.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q101",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L2: How Plants Make Food",
+   "difficulty": "easy",
+   "q": "What is the process plants use to make food?",
+   "choices": [
+    "Photosynthesis",
+    "Digestion",
+    "Evaporation",
+    "Erosion"
+   ],
+   "answer": 0,
+   "tip": "Photo means light.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q102",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L2: How Plants Make Food",
+   "difficulty": "easy",
+   "q": "Which gas do plants take in to make food?",
+   "choices": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Helium",
+    "Hydrogen"
+   ],
+   "answer": 0,
+   "tip": "Animals breathe it out.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q103",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L2: How Plants Make Food",
+   "difficulty": "medium",
+   "q": "What food do plants make?",
+   "choices": [
+    "Sugar",
+    "Salt",
+    "Rock",
+    "Metal"
+   ],
+   "answer": 0,
+   "tip": "It stores energy.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q104",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L2: How Plants Make Food",
+   "difficulty": "medium",
+   "q": "Which are needed for photosynthesis?",
+   "choices": [
+    "Light, water and carbon dioxide",
+    "Soil, salt and oxygen",
+    "Dark, sand and air",
+    "Sugar, smoke and heat"
+   ],
+   "answer": 0,
+   "tip": "Three ingredients.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q105",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L2: How Plants Make Food",
+   "difficulty": "hard",
+   "q": "Where does most of a growing plant's matter come from?",
+   "choices": [
+    "Air and water",
+    "Soil only",
+    "Sunlight turning into matter",
+    "Rocks"
+   ],
+   "answer": 0,
+   "tip": "Light gives energy, not matter.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q106",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L3: How Animals Use Food",
+   "difficulty": "easy",
+   "q": "What breaks food into smaller parts?",
+   "choices": [
+    "Digestion",
+    "Photosynthesis",
+    "Condensation",
+    "Erosion"
+   ],
+   "answer": 0,
+   "tip": "It starts in the mouth.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q107",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L3: How Animals Use Food",
+   "difficulty": "easy",
+   "q": "Which is one use of food in animals?",
+   "choices": [
+    "Growth",
+    "Making sunlight",
+    "Making rain",
+    "Stopping gravity"
+   ],
+   "answer": 0,
+   "tip": "Young animals need it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q108",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L3: How Animals Use Food",
+   "difficulty": "medium",
+   "q": "What helps cells release energy from food?",
+   "choices": [
+    "Oxygen",
+    "Sand",
+    "Sunlight on skin",
+    "Nitrogen"
+   ],
+   "answer": 0,
+   "tip": "You breathe it in.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q109",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L3: How Animals Use Food",
+   "difficulty": "medium",
+   "q": "Which helps a warm-blooded animal stay warm?",
+   "choices": [
+    "Energy from food",
+    "Moonlight",
+    "Its bones alone",
+    "Rocks it eats"
+   ],
+   "answer": 0,
+   "tip": "Think of fuel.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q110",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Energy and Food",
+   "lesson": "L3: How Animals Use Food",
+   "difficulty": "hard",
+   "q": "Why does a hummingbird eat so often?",
+   "choices": [
+    "It uses energy very quickly",
+    "It cannot digest sugar",
+    "It makes food in its wings",
+    "It never rests its beak"
+   ],
+   "answer": 0,
+   "tip": "Its wings beat fast.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q111",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Matter and Energy in Ecosystem",
+   "lesson": "L1: Ecosystems",
+   "difficulty": "easy",
+   "q": "What includes living and nonliving things interacting in an area?",
+   "choices": [
+    "Ecosystem",
+    "Population",
+    "Organ",
+    "Orbit"
+   ],
+   "answer": 0,
+   "tip": "A pond is one.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q112",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Matter and Energy in Ecosystem",
+   "lesson": "L1: Ecosystems",
+   "difficulty": "easy",
+   "q": "Which is a nonliving part of an ecosystem?",
+   "choices": [
+    "Water",
+    "Frog",
+    "Grass",
+    "Mushroom"
+   ],
+   "answer": 0,
+   "tip": "It was never alive.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q113",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Matter and Energy in Ecosystem",
+   "lesson": "L1: Ecosystems",
+   "difficulty": "medium",
+   "q": "What do decomposers do?",
+   "choices": [
+    "Return nutrients to soil",
+    "Make sunlight",
+    "Hunt large animals only",
+    "Make rocks melt"
+   ],
+   "answer": 0,
+   "tip": "Fungi and bacteria.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q114",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Matter and Energy in Ecosystem",
+   "lesson": "L1: Ecosystems",
+   "difficulty": "medium",
+   "q": "What do arrows in a food web show?",
+   "choices": [
+    "The direction energy flows",
+    "Which animal is bigger",
+    "Where animals walk",
+    "Which is older"
+   ],
+   "answer": 0,
+   "tip": "From food to eater.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g5_q115",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Matter and Energy in Ecosystem",
+   "lesson": "L1: Ecosystems",
+   "difficulty": "hard",
+   "q": "If all the frogs vanish, what most likely happens to the insects they ate?",
+   "choices": [
+    "Their number rises",
+    "They all vanish",
+    "Nothing can change",
+    "They become producers"
+   ],
+   "answer": 0,
+   "tip": "Fewer predators.",
+   "svg": "plant_parts"
+  }
+ ]
+}
